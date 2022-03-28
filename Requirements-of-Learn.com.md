@@ -1,6 +1,6 @@
 # Requirements of the Learn.com
 
-## Requirements of Register / Login Process
+## Register / Login 
 
 * Users shall be able to register to the system via entering their e-mail, password, name - surname, phone number, educatonal status, job title.
 * Users must verify their emails before sign in. User shall be able to verify their email by clicking the link in the email.
@@ -10,6 +10,12 @@
 * Users shall be able to update their password by clicking the link in their email.
 * System shall open "Update Password" page, if user clicked on link.
 * System should open a quickview in which users will be able to select their interests about the lecture.
+* Users shall have Loyalty points. Default point of a user shall be zero. 
+* Users shall earn points if they publish a content.
+* Users shall earn points if signed users "Like" their content.
+* Users shall earn points if they edit the content and the edited part accept by the owner of the content.
+* Users shall earn points if signed users "Like" their comments posted under the content.
+
 
 ## Homepage
 
@@ -32,8 +38,21 @@
 ## Content Page
 
 * Content Page should have title, text and image.
+* Number of edits and last edit information should be displayed.
 * If video uploaded video should be displayed at the bottom.
-* There should be 
+* Author of the content should be displayed.
+* Signed users shall be able to vote the content. There should be "Like" and "Unlike" button under the content.
+* Signed users shall be able to report the content. 
+* If a content is reported by a user, system should send notification to admin to control the content.
+* Admin shall be able to delete that content.
+* Signed users shall be able to edit the content.
+* If user edits the page, edits should be sent to the owner of the page.
+* If owner of the page accepts the edit, new version shall be published and points shall add to the editor.
+***If there are more than one edits at the same time, how shall system react?**
+* Signed users shall make comments under the content.
+* Signed users shall be able to vote the comment. There should be "Like" and "Unlike" button under the content.
+* Signed users shall be able to report the comment.
+ 
 
 
 ## Search Page
