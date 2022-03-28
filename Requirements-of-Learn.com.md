@@ -1,0 +1,29 @@
+# Requirements of the Learn.com
+
+## Requirements of Register / Login Process
+
+* Users shall be able to register to the system via entering their e-mail, password, name - surname, phone number, educatonal status, job title.
+* Users must verify their emails before sign in. User shall be able to verify their email by clicking the link in the email.
+* After verify, users shall be able to login the system with their e-mail and password.
+* Users shall be able to reset their password by entering their email.
+* System shall send an email to user's adress.
+* Users shall be able to update their password by clicking the link in their email.
+* System shall open "Update Password" page, if user clicked on link.
+* System should open a quickview in which users will be able to select their interests about the lecture.
+
+## Homepage
+
+* System shall display the most popular contents related to user's interests.
+* In each module system shall view 4 contents.
+* Contents should be displayed as categories. 4 Category modules should be displayed through user interest.
+
+![image](https://user-images.githubusercontent.com/100789217/160462005-f3a6dfc4-110c-4e11-b3dd-9cdfeae11ea1.png)
+
+* Users shall be able to open that content by clicking on the link. (Content Page)
+* Users shall be able to open category page. ( Category Page )
+* Users shall be able to see all categories in the categories module.
+* System shall 
+
+
+
+## Search Page
