@@ -21,9 +21,19 @@
 
 * Users shall be able to open that content by clicking on the link. (Content Page)
 * Users shall be able to open category page. ( Category Page )
-* Users shall be able to see all categories in the categories module.
-* System shall 
+* Users shall be able to see most popular 8 categories.
+* System shall open the categories page if user click on category module content.
+* Users should be open "Add Content Page" with the clicking icon at the top.
 
+![image](https://user-images.githubusercontent.com/100789217/160466427-83ce47bc-54e3-424f-9841-760ba1d638e4.png)
+
+
+
+## Content Page
+
+* Content Page should have title, text and image.
+* If video uploaded video should be displayed at the bottom.
+* There should be 
 
 
 ## Search Page
