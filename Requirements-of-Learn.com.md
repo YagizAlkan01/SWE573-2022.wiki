@@ -38,10 +38,16 @@
 ## Content Page
 
 * Content Page should have title, text and image.
+* Author of the content and the publish date should be displayed under the title.
+* Author of the content should be displayed.
 * Number of edits and last edit information should be displayed.
 * If video uploaded video should be displayed at the bottom.
-* Author of the content should be displayed.
+* Number of "Likes" and "Unlikes" should be viewed.
 * Signed users shall be able to vote the content. There should be "Like" and "Unlike" button under the content.
+* User shall be able to vote only once. User shall be able to change between "Like" & "Unlike"
+* User shall not be able to select both "Like" & "Unlike".
+* If signed user liked the content, content owner shall earn points. 
+* If user changes "Like" to "Unlike", the point content owner earned should be deleted.
 * Signed users shall be able to report the content. 
 * If a content is reported by a user, system should send notification to admin to control the content.
 * Admin shall be able to delete that content.
@@ -51,8 +57,13 @@
 ***If there are more than one edits at the same time, how shall system react?**
 * Signed users shall make comments under the content.
 * Signed users shall be able to vote the comment. There should be "Like" and "Unlike" button under the content.
+* User shall be able to vote only once. User shall be able to change between "Like" & "Unlike"
+* User shall not be able to select both "Like" & "Unlike".
+* If signed user liked the comment, comment owner shall earn points. 
+* If user changes "Like" to "Unlike", the point content owner earned should be deleted.
 * Signed users shall be able to report the comment.
- 
+
+
 
 
 ## Search Page
