@@ -63,6 +63,7 @@
 * If user changes "Like" to "Unlike", the point content owner earned should be deleted.
 * Signed users shall be able to report the comment.
 
+![image](https://user-images.githubusercontent.com/100789217/161127267-85c4c3bc-b650-454d-b321-55fc0b04f2b0.png)
 
 
 
