@@ -56,6 +56,7 @@
 * If owner of the page accepts the edit, new version shall be published and points shall add to the editor.
 ***If there are more than one edits at the same time, how shall system react?**
 * Signed users shall make comments under the content.
+* Comments should not be blank. If user clicks on "Publish Comment" button without, system should display a warning.
 * Signed users shall be able to vote the comment. There should be "Like" and "Unlike" button under the content.
 * User shall be able to vote only once. User shall be able to change between "Like" & "Unlike"
 * User shall not be able to select both "Like" & "Unlike".
@@ -63,7 +64,8 @@
 * If user changes "Like" to "Unlike", the point content owner earned should be deleted.
 * Signed users shall be able to report the comment.
 
-![image](https://user-images.githubusercontent.com/100789217/161127267-85c4c3bc-b650-454d-b321-55fc0b04f2b0.png)
+![image](https://user-images.githubusercontent.com/100789217/161127418-1d9b4ae9-7704-4715-a7dd-20610cc20712.png)
+
 
 
 
