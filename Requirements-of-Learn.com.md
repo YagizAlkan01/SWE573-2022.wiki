@@ -69,4 +69,13 @@
 
 
 
-## Search Page
+## Add Content Page
+* If signed users click on "Upload Content", page should open in that user can add content.
+* Signed users shall be able to add new contents.
+* Users should be able to add text and image.
+* There should be text box to enter the title of the content.
+* Title should be mandotary. Users should see warning if user tries to publish content without title.
+* There should be different textbox to enter details of the content.
+* Details should be mandotary. Users should see warning if user tries to publish content without details.
+
+![image](https://user-images.githubusercontent.com/100789217/161316175-3fe6c627-9134-4640-a457-d18f40248a2d.png)
